@@ -11,11 +11,17 @@ Checkout [Self-250](self250) for more context.
 This is not a philosophy prompt. 
 It's a question-mark in front of your relationship. 
 If they go away never to return, or if they become a permanent fixture in your life forever.
-What you're going to do in the next 20 minutes is start clarifying what they mean.
-What they mean to you, to themselves, or to anyone else.
+
+What you're going to do in the next 20 minutes is start clarifying your understanding of how they exist and what makes them real,
+what they mean to you, to themselves, or to anyone else.
+
+The point of the exercise is not to get it "right", but to meditate on their existence as a whole, independent of you.
+250 words is a budget you can spend however makes most sense. It can be lists, or short descriptions, or an inspiring body of text.
+Its goal is to be useful and informative. To speak to the part of your friend that is most true.
 
 
-Other things that might matter:
+Here are some starters that might be helpful to address:
+
 1. Who they are, how they spend their time.
 1. Their goals and interests.   
 2. Their plan to get there. Their doubts in the way.   
@@ -30,7 +36,7 @@ If it is a co-worker or a stranger, write as if informing a stranger.
 Then revise it so that it informs you.
 Then revise it so it informs your friend.
 
-Whether your self is absolutely clear or not, now is a great time to take stock.
+Whether you know them well or not, now is a great time to take stock.
 
 1. Open any text editor, and watch the clock: 20 minutes.   
 2. Write 250 words, and if there's time, edit them. 
