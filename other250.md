@@ -15,10 +15,11 @@ What you're going to do in the next 20 minutes is start clarifying what they mea
 What they mean to you, to themselves, or to anyone else.
 
 
-Other things that might matter:  
-1. Their ideal outcome. A dream of who they are, where, and how they live.  
+Other things that might matter:
+1. Who they are, how they spend their time.
+1. Their goals and interests.   
 2. Their plan to get there. Their doubts in the way.   
-3. Who they are regardless.
+3. Their most stable trait.
 4. The things of their past that most define them.
 
 ## 2. Write it down (20 minutes, write 250 words)
